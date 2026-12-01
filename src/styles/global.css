@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-fredoka: 'Fredoka', cursive, sans-serif;
+  --font-nunito: 'Nunito', sans-serif;
+}
+
+body {
+  font-family: var(--font-nunito);
+}
+
+.font-fredoka {
+  font-family: var(--font-fredoka);
+}
+
+/* Pure black & white crisp display helper for coloring canvases */
+.coloring-canvas-paper {
+  background-color: #ffffff;
+  background-image: radial-gradient(#e5e7eb 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}

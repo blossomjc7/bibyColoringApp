@@ -1,0 +1,167 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ColoringStudio from '../components/ColoringStudio';
+import MembershipModal from '../components/MembershipModal';
+import PricingPlans from '../components/PricingPlans';
+import { Sparkles, Paintbrush, Download, ShieldCheck, Layers, BookOpen } from 'lucide-react';
+---
+
+<Layout title="bibyColoring | Bold-Line Kids Coloring Book Studio & Amazon KDP PDF Creator">
+	<!-- Navigation -->
+	<header class="w-full max-w-6xl mx-auto px-4 py-6 flex items-center justify-between">
+		<div class="flex items-center gap-3">
+			<div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-sky-500 to-indigo-600 flex items-center justify-center text-white text-2xl shadow-md shadow-sky-500/20 font-bold font-fredoka">
+				🖍️
+			</div>
+			<div>
+				<span class="text-2xl font-extrabold tracking-tight text-slate-900 font-fredoka">bibyColoring</span>
+				<span class="hidden sm:inline-block ml-2 px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-100 text-sky-800">Bold-Line Studio</span>
+			</div>
+		</div>
+
+		<nav class="flex items-center gap-3 sm:gap-4">
+			<a href="#studio" class="text-sm font-bold text-slate-700 hover:text-slate-950 transition-colors">Studio</a>
+			<a href="#features" class="text-sm font-bold text-slate-700 hover:text-slate-950 transition-colors hidden sm:block">Features</a>
+			<a href="#pricing" class="text-sm font-bold text-slate-700 hover:text-slate-950 transition-colors hidden sm:block">Plans from $5</a>
+			<a href="https://bibyapp.csaonlineshop.com" class="text-xs font-extrabold text-amber-800 bg-amber-100 hover:bg-amber-200 px-3 py-1.5 rounded-full transition-colors hidden md:inline-block">
+				🦁 Storybooks Twin
+			</a>
+			<MembershipModal client:load />
+		</nav>
+	</header>
+
+	<!-- High-Intent SEO Hero Section -->
+	<section class="max-w-4xl mx-auto text-center px-4 pt-6 pb-10">
+		<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-100/80 border border-sky-200 text-sky-900 text-xs sm:text-sm font-bold mb-6">
+			<Sparkles class="w-4 h-4 text-sky-600" />
+			Pure Black Bold Outlines • Zero Gray Shading • 8.5" × 11" Amazon KDP Ready
+		</div>
+
+		<h1 class="text-4xl sm:text-6xl font-extrabold text-slate-950 font-fredoka leading-tight tracking-tight mb-6">
+			Create Bold-Line Kids Coloring Books in Minutes
+		</h1>
+
+		<p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto font-medium mb-8 leading-relaxed">
+			Design big, bold, smudge-free coloring books tailored to your child's age and favorite worlds — from doctors, pilots, and mum baking in the kitchen to forest, ocean, and sky animals. Print at home tonight, publish to Amazon KDP, or order a physical book delivered to your door!
+		</p>
+
+		<div class="flex flex-wrap items-center justify-center gap-3">
+			<a href="#studio" class="px-7 py-3.5 rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white font-extrabold text-sm shadow-lg shadow-sky-500/25 transition-all">
+				🖍️ Start Building Free Coloring Book
+			</a>
+			<a href="#pricing" class="px-7 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-slate-900 border border-slate-200 font-extrabold text-sm shadow-xs transition-all">
+				Plans Starting at $5 →
+			</a>
+		</div>
+	</section>
+
+	<!-- 3 Target Age Tiers Banner -->
+	<section class="max-w-5xl mx-auto px-4 pb-12">
+		<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+			<div class="p-5 rounded-3xl bg-sky-50/80 border border-sky-200 text-left">
+				<div class="inline-block px-3 py-1 rounded-full text-xs font-black bg-sky-200/80 text-sky-950 mb-2">
+					Ages 3 – 5 • Little Hands
+				</div>
+				<h3 class="font-black text-slate-900 font-fredoka text-lg mb-1">Extra-Thick Chunky Outlines</h3>
+				<p class="text-xs text-slate-700 leading-relaxed">
+					Huge simple shapes with thick black borders and zero background clutter — engineered specifically for toddler crayon grip and confidence.
+				</p>
+			</div>
+
+			<div class="p-5 rounded-3xl bg-indigo-50/80 border border-indigo-200 text-left">
+				<div class="inline-block px-3 py-1 rounded-full text-xs font-black bg-indigo-200/80 text-indigo-950 mb-2">
+					Ages 4 – 8 • Early Explorers
+				</div>
+				<h3 class="font-black text-slate-900 font-fredoka text-lg mb-1">Bold Pixie Storybook Line Art</h3>
+				<p class="text-xs text-slate-700 leading-relaxed">
+					Adorable expressive characters with fun profession tools, kitchen props, and animals across forest, ocean, and sky habitats.
+				</p>
+			</div>
+
+			<div class="p-5 rounded-3xl bg-emerald-50/80 border border-emerald-200 text-left">
+				<div class="inline-block px-3 py-1 rounded-full text-xs font-black bg-emerald-200/80 text-emerald-950 mb-2">
+					Ages 9 – 12 • Young Artists
+				</div>
+				<h3 class="font-black text-slate-900 font-fredoka text-lg mb-1">Crisp Ink Scenes & World Building</h3>
+				<p class="text-xs text-slate-700 leading-relaxed">
+					Clean pure black ink outlines with exciting vehicles, fantasy worlds, and themed stories — still 100% free of murky gray shading.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Interactive Coloring Book Studio -->
+	<section id="studio" class="py-10 bg-gradient-to-b from-transparent via-sky-50/60 to-transparent">
+		<div class="max-w-6xl mx-auto px-4 text-center mb-6">
+			<h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-fredoka">
+				bibyColoring 32-Page Book Studio
+			</h2>
+			<p class="text-slate-600 text-sm sm:text-base mt-2">
+				Choose from 10 worlds, 80+ characters & professions, and 100+ object nodes to generate a print-ready 8.5" × 11" coloring book.
+			</p>
+		</div>
+
+		<ColoringStudio client:load />
+	</section>
+
+	<!-- Why Parents & KDP Creators Choose bibyColoring -->
+	<section id="features" class="max-w-5xl mx-auto px-4 py-16">
+		<div class="text-center mb-12">
+			<h2 class="text-3xl font-extrabold text-slate-900 font-fredoka">
+				Built for Crisp Printing & Screen-Free Joy
+			</h2>
+			<p class="text-slate-600 text-sm mt-2">
+				Every technical detail handled automatically — from pure black threshold filtering to Amazon KDP bleed margins.
+			</p>
+		</div>
+
+		<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+			<div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-xs">
+				<div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center mb-4">
+					<Paintbrush class="w-6 h-6" />
+				</div>
+				<h3 class="text-lg font-bold font-fredoka text-slate-900 mb-2">Pure Black & White Purifier</h3>
+				<p class="text-sm text-slate-600 leading-relaxed">
+					Our built-in monochrome threshold purifier eliminates gray shading, muddy gradients, and smudges — delivering crisp black strokes on solid white paper.
+				</p>
+			</div>
+
+			<div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-xs">
+				<div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center mb-4">
+					<Layers class="w-6 h-6" />
+				</div>
+				<h3 class="text-lg font-bold font-fredoka text-slate-900 mb-2">Complete 32-Page KDP Structure</h3>
+				<p class="text-sm text-slate-600 leading-relaxed">
+					Includes Cover, Title, Copyright, Dedication, Directions, Table of Contents, Color Test Swatches, 12 single-sided chapters with Bleed-Guards, Award Certificate & End Notes.
+				</p>
+			</div>
+
+			<div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-xs">
+				<div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4">
+					<Download class="w-6 h-6" />
+				</div>
+				<h3 class="text-lg font-bold font-fredoka text-slate-900 mb-2">Copy, Download PNG or Print</h3>
+				<p class="text-sm text-slate-600 leading-relaxed">
+					Copy any coloring diagram to clipboard, save individual PNGs, download the 8.5" × 11" PDF instantly, or order a physical book shipped to your door.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Pricing & White-Label Print Fulfillment Section -->
+	<PricingPlans client:load />
+
+	<!-- Footer -->
+	<footer class="w-full border-t border-slate-200 py-10 text-center text-xs text-slate-600 bg-slate-50">
+		<div class="max-w-4xl mx-auto px-4 space-y-3">
+			<div class="flex flex-wrap items-center justify-center gap-6 font-bold text-slate-900 text-sm">
+				<a href="#studio" class="hover:underline">Coloring Studio</a>
+				<a href="#features" class="hover:underline">Features</a>
+				<a href="#pricing" class="hover:underline">Plans from $5</a>
+				<a href="https://bibyapp.csaonlineshop.com" class="hover:underline">bibyApp Storybooks</a>
+				<a href="https://csaonlineshop.gumroad.com" target="_blank" rel="noreferrer" class="hover:underline">Official Store</a>
+			</div>
+			<p>© {new Date().getFullYear()} bibyColoring. All rights reserved. Premium print & worldwide doorstep delivery.</p>
+		</div>
+	</footer>
+</Layout>

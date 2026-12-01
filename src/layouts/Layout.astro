@@ -1,0 +1,29 @@
+---
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const {
+	title = "bibyColoring | Bold-Line Kids Coloring Book Studio & Amazon KDP PDF Creator",
+	description = "Create personalized 32-page bold-line children's coloring books with thick black outlines and zero gray shading. 100+ themes, professions, and animal habitats for Ages 3-5, 4-8, and 9-12."
+} = Astro.props;
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content={description} />
+		<title>{title}</title>
+		<!-- Gumroad Overlay JS for seamless in-app purchasing -->
+		<script src="https://gumroad.com/js/gumroad.js" async></script>
+	</head>
+	<body class="min-h-screen bg-[#FAFCFF] text-slate-900 antialiased selection:bg-sky-200 selection:text-slate-900">
+		<slot />
+	</body>
+</html>

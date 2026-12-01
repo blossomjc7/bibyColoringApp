@@ -1,0 +1,13 @@
+name = "bibycoloring"
+compatibility_date = "2026-11-29"
+compatibility_flags = ["nodejs_compat"]
+
+# Cloudflare D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "bibycoloring-db"
+database_id = "5f686643-70fa-4361-821c-ee4623dff826"
+
+# Cloudflare Workers AI binding for free line-art image generation & LLM fallback
+[ai]
+binding = "AI"
