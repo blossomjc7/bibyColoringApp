@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { KeyRound, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 
 export default function MembershipModal() {
@@ -10,6 +10,12 @@ export default function MembershipModal() {
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [isMember, setIsMember] = useState(false);
+
+  useEffect(() => {
+    const handler = () => setIsOpen(true);
+    window.addEventListener('open-biby-signin', handler);
+    return () => window.removeEventListener('open-biby-signin', handler);
+  }, []);
 
   const handleVerifyGumroad = async (e: React.FormEvent) => {
     e.preventDefault();

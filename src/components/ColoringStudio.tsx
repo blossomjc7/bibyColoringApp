@@ -961,7 +961,7 @@ export default function ColoringStudio() {
               Your 12-chapter coloring book blueprint and already-drawn pages are completely safe! You can download your PDF right now or unlock unlimited passes below.
             </p>
 
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-2.5">
               {book && (
                 <button
                   onClick={() => {
@@ -970,22 +970,43 @@ export default function ColoringStudio() {
                   }}
                   className="w-full py-3.5 px-6 rounded-2xl bg-sky-500 hover:bg-sky-600 text-white font-bold flex items-center justify-center gap-2 shadow-lg cursor-pointer"
                 >
-                  <FileText className="w-5 h-5" /> Download Prompt & Chapter Blueprint PDF
+                  <FileText className="w-5 h-5" /> Download Prompt & Chapter Blueprint PDF (Free)
                 </button>
               )}
 
-              <a
-                href="https://csaonlineshop.gumroad.com/l/axngqv?wanted=true"
-                target="_blank"
-                rel="noreferrer"
-                className="gumroad-button w-full py-3.5 px-6 rounded-2xl bg-slate-900 hover:bg-black text-white font-bold flex items-center justify-center gap-2 shadow-md"
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <a
+                  href="https://csaonlineshop.gumroad.com/l/axngqv?wanted=true"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="gumroad-button py-3 px-4 rounded-2xl bg-slate-900 hover:bg-black text-white text-xs font-extrabold flex items-center justify-center gap-1.5 shadow-md"
+                >
+                  <Sparkles className="w-4 h-4 text-sky-400" /> Buy Starter Pack ($5)
+                </a>
+
+                <a
+                  href="#pricing"
+                  onClick={() => setQuotaModalOpen(false)}
+                  className="py-3 px-4 rounded-2xl bg-sky-100 hover:bg-sky-200 text-slate-900 text-xs font-extrabold flex items-center justify-center gap-1.5"
+                >
+                  <span>📋 Compare All 6 Plans</span>
+                </a>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setQuotaModalOpen(false);
+                  window.dispatchEvent(new Event('open-biby-signin'));
+                }}
+                className="w-full py-2.5 px-4 rounded-2xl border border-sky-300 bg-sky-50 hover:bg-sky-100 text-slate-900 text-xs font-extrabold cursor-pointer transition-colors"
               >
-                <Sparkles className="w-5 h-5 text-sky-400" /> Unlock Starter Pack ($5) or Yearly Pass
-              </a>
+                🔑 Already Bought a Pass? Sign In / Enter License Key
+              </button>
 
               <button
                 onClick={() => setQuotaModalOpen(false)}
-                className="w-full py-2 text-slate-500 hover:text-slate-800 text-sm font-semibold cursor-pointer"
+                className="w-full py-1.5 text-slate-500 hover:text-slate-800 text-xs font-semibold cursor-pointer"
               >
                 Continue Exploring Free Studio
               </button>
