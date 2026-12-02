@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import ColoringStudio from '../components/ColoringStudio';
 import MembershipModal from '../components/MembershipModal';
 import PricingPlans from '../components/PricingPlans';
+import LegalFooterModals from '../components/LegalFooterModals';
 import { Sparkles, Paintbrush, Download, ShieldCheck, Layers, BookOpen } from 'lucide-react';
 ---
 
@@ -165,6 +166,7 @@ import { Sparkles, Paintbrush, Download, ShieldCheck, Layers, BookOpen } from 'l
 				<a href="https://bibybible.csaonlineshop.com" class="hover:underline">📖 bibyBible Stories</a>
 				<a href="https://csaonlineshop.gumroad.com" target="_blank" rel="noreferrer" class="hover:underline">Official Store</a>
 			</div>
+			<LegalFooterModals client:load />
 			<p>© {new Date().getFullYear()} bibyColoring. All rights reserved. Premium print & worldwide doorstep delivery.</p>
 		</div>
 	</footer>
